@@ -19,7 +19,7 @@ dependencies {
 	implementation "org.springframework.boot:spring-boot-starter-web"
 
 	implementation "org.springframework.boot:spring-boot-starter-actuator"
-	implementation "io.micrometer:micrometer-core:1.17.0"
+	implementation "io.micrometer:micrometer-core:1.18.1"
 	implementation "io.micrometer:micrometer-registry-prometheus:1.17.0"
 
 	implementation "org.mapstruct:mapstruct:1.6.3"
